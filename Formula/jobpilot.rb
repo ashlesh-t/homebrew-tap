@@ -6,8 +6,8 @@ class Jobpilot < Formula
 
   desc "Automated job-hunt pipeline for Claude Code (scrape → score → tailor → notify)"
   homepage "https://github.com/ashlesh-t/jobpilot"
-  url "https://files.pythonhosted.org/packages/source/j/jobpilot-ai/jobpilot_ai-2.0.0.tar.gz"
-  sha256 "e738f53e5756986fe654b7773bb4379732dea4a60982cc07f2ef5b1e9a555096"
+  url "https://files.pythonhosted.org/packages/source/j/jobpilot-ai/jobpilot_ai-3.0.0.tar.gz"
+  sha256 "3345081768b9cfb0d9a6b12ff3969d90943706972a18d5dc94d10bc6a0a3d1f3"
   license "MIT"
 
   depends_on "python@3.12"
